@@ -1,0 +1,5 @@
+.env
+*.key
+pi_key*
+known_hosts
+.DS_Store
